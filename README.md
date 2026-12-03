@@ -19,6 +19,24 @@
   <a href="https://github.com/0x5b62656e5d/peekaboo/releases">All releases</a>
 </p>
 
+## Install
+
+peekaboo needs **macOS 27.0** or later. Install it with [Homebrew](https://brew.sh):
+
+```sh
+brew install --cask 0x5b62656e5d/benkou/peekaboo
+```
+
+Or install it yourself:
+
+1. [Download `peekaboo.zip`](https://github.com/0x5b62656e5d/peekaboo/releases/latest/download/peekaboo.zip) and unzip it.
+2. Move `peekaboo.app` into your **Applications** folder. macOS hides the divider for apps run from anywhere else.
+3. Open it.
+4. Allow **Accessibility** when asked. That's how peekaboo sees where your icons are.
+
+> [!NOTE]
+> peekaboo isn't notarized by Apple, so macOS may block it the first time you open it. Go to **System Settings > Privacy & Security** and click **Open Anyway**. You only need to do this once, since peekaboo installs its own updates.
+
 ## Features
 
 - **Hide menu bar icons.** A small divider sits in your menu bar. Icons to its left hide, icons to its right stay put. Click the divider to peek at the hidden ones.
@@ -26,18 +44,6 @@
 - **Hide them again automatically.** Revealed icons can tuck themselves away after a delay you pick, from instantly to 10 seconds. peekaboo waits while you're using them.
 - **Quiet the app menus.** File, Edit, View and the rest stay hidden until you hover the menu bar. The Apple logo and the app's name always stay.
 - **Make it yours.** Pick a chevron, dot, diamond or line for the divider, hide the clock and Control Center, and launch peekaboo at login.
-
-## Install
-
-peekaboo needs **macOS 27** or later.
-
-> [!NOTE]
-> peekaboo isn't notarized by Apple, so macOS may block it the first time you open it. Go to **System Settings > Privacy & Security** and click **Open Anyway**. You only need to do this once, since peekaboo installs its own updates.
-
-1. [Download `peekaboo.zip`](https://github.com/0x5b62656e5d/peekaboo/releases/latest/download/peekaboo.zip) and unzip it.
-2. Move `peekaboo.app` into your **Applications** folder. macOS hides the divider for apps run from anywhere else.
-3. Open it.
-4. Allow **Accessibility** when asked. That's how peekaboo sees where your icons are.
 
 ### Permissions
 
